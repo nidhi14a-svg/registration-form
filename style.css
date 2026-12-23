@@ -1,0 +1,193 @@
+/* ---------- Base ---------- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #e0e7ff, #f0f4f8);
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 15px;
+}
+
+/* ---------- Card ---------- */
+.card {
+    background: #fff;
+    width: 100%;
+    max-width: 520px;
+    padding: 35px 40px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.card h1 {
+    text-align: center;
+    color: #3730a3;
+    font-size: 26px;
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #6b7280;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* ---------- Form ---------- */
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group > label {
+    display: block;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 15px;
+    font-family: inherit;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background: #f9fafb;
+    transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+input:hover,
+select:hover,
+textarea:hover {
+    border-color: #94a3b8;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #4f46e5;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Radio buttons */
+.radio-group {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.radio {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.radio input {
+    accent-color: #4f46e5;
+    cursor: pointer;
+}
+
+/* ---------- Errors ---------- */
+.error {
+    display: block;
+    color: #dc2626;
+    font-size: 13px;
+    margin-top: 4px;
+    min-height: 16px;
+}
+
+.input-error {
+    border-color: #dc2626 !important;
+    background: #fef2f2 !important;
+}
+
+/* ---------- Button ---------- */
+.btn {
+    display: inline-block;
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    background: #4f46e5;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.btn:hover {
+    background: #4338ca;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+/* ---------- Output Card (submit.php) ---------- */
+.output-card h1 {
+    color: #15803d;
+}
+
+.output-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+}
+
+.output-table th,
+.output-table td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 15px;
+    vertical-align: top;
+}
+
+.output-table th {
+    width: 38%;
+    color: #4b5563;
+    background: #f9fafb;
+}
+
+.output-table tr:hover td,
+.output-table tr:hover th {
+    background: #eef2ff;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 480px) {
+    .card {
+        padding: 25px 20px;
+    }
+
+    .card h1 {
+        font-size: 22px;
+    }
+
+    .radio-group {
+        gap: 14px;
+    }
+}
